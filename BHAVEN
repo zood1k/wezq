@@ -1,0 +1,18 @@
+-- Fling car Brookhaven by cimacc
+local player = game.Players.LocalPlayer.Name
+local ppl = game.Players.LocalPlayer.PlayerGui
+Instance.new("ScreenGui", ppl)
+ppl.ScreenGui.Name = "MyGui1"
+Instance.new("TextButton", ppl.MyGui1)
+local b = game.Players.LocalPlayer.PlayerGui.MyGui1.TextButton
+b.Text = "Fling car by cimacc"
+b.Size = UDim2.new(0.3, 1, 0.1)
+b.Draggable = true
+b.TextSize = 14
+b.MouseButton1Click:Connect(function()
+  Workspace[player].Head.CFrame = CFrame.new(-61.1931343, -300.03904629, -5.78899622, 1, -6.60259411e-06, -0.000170271436, 1.0472202e-07, 0.999269009, -0.0382303186, 0.00017039619, 0.0382303223, 0.999269009)
+  wait(0.2)
+  Workspace[player].Humanoid.Jump = true
+  wait(0.2)
+  Workspace[player].Head.CFrame = CFrame.new(-61.1931343, 5.03904629, -5.78899622, 1, -6.60259411e-06, -0.000170271436, 1.0472202e-07, 0.999269009, -0.0382303186, 0.00017039619, 0.0382303223, 0.999269009)
+end)
